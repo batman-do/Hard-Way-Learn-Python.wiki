@@ -29,7 +29,7 @@ l2 = [1, 2, 3]
 print(l1 == l2)  # True
 print(l1 is l2)  # False
 ```
-## **2.`lambda` function**
+## **2. `lambda` function**
 * `lambda <tham so>: <bieu thuc>`
 * **Nhược điểm**:
   * Không có tên nên khó debug, theo dõi
