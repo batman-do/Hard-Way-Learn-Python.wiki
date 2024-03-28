@@ -46,3 +46,11 @@
     * Object behaves differently based on a finite amount of states.
     * Examples:
         * Finite State Machines
+
+
+Examples:
+1. Singleton (DB driver)
+2. Facade (building front view)
+3. Bridge/Connector (APIs)
+4. Strategy ( notification to sales clients)
+5. Pub-Sub/Observer (event based)
